@@ -1,0 +1,17 @@
+# Chat API
+
+Простой чат-бэкенд на FastAPI + SQLAlchemy (SQLite).
+
+## Запуск
+
+python -m venv venv
+venv\Scripts\activate        # Windows (source venv/bin/activate — Linux/Mac)
+pip install -r requirements.txt
+uvicorn main:app --reload
+
+## Эндпоинты
+
+- GET  /sessions — список сессий
+- POST /sessions — создать сессию
+- POST /message  — отправить сообщение (получить ответ)
+- GET  /history/{session_id} — история переписки
